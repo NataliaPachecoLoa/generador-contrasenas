@@ -1,17 +1,17 @@
-# 🔐 Generador Seguro de Contraseñas
+#  Generador Seguro de Contraseñas
 
 Proyecto integrador de la asignatura **Lógica de Programación** (paralelo 1-CIB-1A), Universidad Internacional del Ecuador (UIDE).
 
-## 👩‍💻 Integrante
+##  Integrante
 - **Natalia Pacheco Loaiza**
 
 **Docente:** Estefanía Heredia Jiménez
 **Fecha:** 13 de diciembre de 2026
 
-## 🎯 Objetivo del sistema
+##  Objetivo del sistema
 Ayudar a las personas a crear contraseñas seguras y a revisar qué tan seguras son las que ya usan. Así se reduce el riesgo de robo de cuentas, uno de los problemas de seguridad digital más comunes en la sociedad actual.
 
-## ⚙️ Funcionalidades
+##  Funcionalidades
 | Opción | Funcionalidad | Descripción |
 |---|---|---|
 | 1 | Generar contraseña segura | El usuario elige la longitud (mínimo 8) y si incluye mayúsculas, números y símbolos. Los caracteres se eligen al azar. |
@@ -21,7 +21,7 @@ Ayudar a las personas a crear contraseñas seguras y a revisar qué tan seguras 
 
 Si la longitud es menor a 8 se usa 8, y si la opción no existe se avisa al usuario.
 
-## 🗂️ Estructura del repositorio
+## Estructura del repositorio
 ```
 generador-contrasenas/
 ├── main.py            # Programa principal: menú (while) y decisiones (if/elif/else)
@@ -33,7 +33,7 @@ generador-contrasenas/
     └── arquitectura.png   # Diagrama de arquitectura del sistema
 ```
 
-## 📚 Contenidos de la asignatura aplicados
+## Contenidos de la asignatura aplicados
 | Unidad | Tema | Dónde se aplica |
 |---|---|---|
 | 1 | Resolución de problemas y entorno (Python, VS Code) | Análisis del problema de las contraseñas débiles |
@@ -41,7 +41,7 @@ generador-contrasenas/
 | 3 | Condicionales y bucles | `if/elif/else` en el menú y la evaluación; `while` en el menú; `for` para recorrer caracteres |
 | 4 | Estructuras de datos y funciones | Tupla `simbolos`, lista `comunes`, historial como lista de diccionarios, funciones con parámetros y `return` de dos valores, `import` de `funciones.py` |
 
-## ▶️ Cómo ejecutarlo
+##  Cómo ejecutarlo
 1. Tener instalado **Python 3**.
 2. Abrir la carpeta del proyecto en Visual Studio Code o en una terminal.
 3. Ejecutar:
@@ -49,12 +49,7 @@ generador-contrasenas/
 python main.py
 ```
 
-## 🖼️ Diagramas
+##  Diagramas
 ### Casos de uso
-![Casos de uso](diagramas/casos_uso.png)
-
 ### Diagrama de flujo
-![Diagrama de flujo](diagramas/flujo.png)
-
 ### Arquitectura
-![Arquitectura](diagramas/arquitectura.png)
